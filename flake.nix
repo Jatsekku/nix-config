@@ -29,6 +29,12 @@
       inputs.bash-logger.follows = "bash-logger";
     };
 
+    # Self-improving AI agent
+    hermes-agent = {
+      url = "github:NousResearch/hermes-agent";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Manage a user environment using Nix.
     home-manager = {
       url = "github:nix-community/home-manager";
