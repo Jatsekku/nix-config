@@ -29,6 +29,12 @@
       inputs.bash-logger.follows = "bash-logger";
     };
 
+    # Self-improving AI agent
+    hermes-agent = {
+      url = "github:lassulus/hermes-agent/fix/nix-patchelf-version";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Manage a user environment using Nix.
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -58,7 +64,7 @@
 
     # Higher-level VM managament based on NixVirt
     nix-vm = {
-      url = "path:/home/jatsekku/nixVM";
+      url = "path:/home/jatsekku/Projects/nixVM";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
