@@ -51,7 +51,7 @@
     };
 
     # Nix Packages collection & NixOS.
-    nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-26.11";
 
     # Configure Neovim with Nix.
     nixvim = {
