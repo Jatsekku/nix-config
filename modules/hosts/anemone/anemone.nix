@@ -43,6 +43,7 @@
       system.nh
       system.nix
 
+      utils.btop
       utils.fzf
       utils.pciutils
       utils.radeontop
