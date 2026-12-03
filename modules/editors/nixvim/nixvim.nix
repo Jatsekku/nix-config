@@ -6,6 +6,7 @@
 
       programs.nixvim = {
         enable = true;
+        defaultEditor = lib.mkDefault true;
         viAlias = lib.mkDefault true;
         vimAlias = lib.mkDefault true;
 
