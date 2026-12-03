@@ -1,6 +1,7 @@
-{ den, ... }: {
+{ den, ... }:
+{
   den.aspects.web.chromium = {
-    # Allow unfree chromium and widevine-cdm
+    # Chromium/widevine are unfree; keep the old permission mechanism
     includes = [
       (den.batteries.unfree [
         "chromium"
@@ -10,7 +11,6 @@
     ];
 
     nixos = { pkgs, ... }: {
-      # Install chromium with WideVine to play DRM-protected content
       environment.systemPackages = [
         ((pkgs.chromium.override { enableWideVine = true; }).override {
           commandLineArgs = [
@@ -19,6 +19,14 @@
           ];
         })
       ];
+
+      programs.chromium = {
+        enable = true;
+        extensions = [
+          # Bitwarden Password Manager
+          "nngceckbapebfimnlniiiahkandclblb"
+        ];
+      };
     };
   };
 }
