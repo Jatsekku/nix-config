@@ -25,6 +25,8 @@
         extensions = [
           # Bitwarden Password Manager
           "nngceckbapebfimnlniiiahkandclblb"
+          # Vimium
+          "dbepggeogbaibhgnhhndojpepiihcmeb"
         ];
       };
     };
