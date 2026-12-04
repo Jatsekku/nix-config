@@ -6,6 +6,7 @@
   den.aspects.anemone = {
     includes = with den.aspects; [
       ai.claude
+      ai.opencode
 
       cad.kicad
       cad.klayout
