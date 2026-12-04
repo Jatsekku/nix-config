@@ -24,6 +24,8 @@
       "homeManager"
     ];
     includes = [
+      # Projects all homeManager aspects on all user on host
+      den.batteries.host-aspects
       # Use HM to config zsh for each user
       den.aspects.shells.zsh
       # Set clean home layout
