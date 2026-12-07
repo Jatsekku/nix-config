@@ -5,6 +5,8 @@
 {
   den.aspects.iris = {
     includes = with den.aspects; [
+      ai.omniroute
+
       editors.nixvim
 
       services.avahi
