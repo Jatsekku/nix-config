@@ -6,6 +6,7 @@
   den.aspects.iris = {
     includes = with den.aspects; [
       ai.hermes
+      ai.hermes.telegram
       ai.omniroute
 
       editors.nixvim
