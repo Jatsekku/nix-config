@@ -5,6 +5,7 @@
 {
   den.aspects.iris = {
     includes = with den.aspects; [
+      ai.hermes
       ai.omniroute
 
       editors.nixvim
