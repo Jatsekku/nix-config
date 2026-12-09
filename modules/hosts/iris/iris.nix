@@ -10,6 +10,7 @@
       ai.omniroute
 
       desktop.plasma-bigscreen
+      desktop.sddm
 
       editors.nixvim
 
