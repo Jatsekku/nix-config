@@ -12,7 +12,6 @@
       cad.kicad
       cad.klayout
 
-      desktop.niri
       desktop.plasma
       desktop.sddm
 
