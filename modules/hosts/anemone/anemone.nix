@@ -43,6 +43,8 @@
       system.nh
       system.nix
 
+      terminals.alacritty
+
       utils.btop
       utils.fzf
       utils.pciutils
