@@ -10,6 +10,10 @@
       ai.omniroute
 
       desktop.plasma-bigscreen
+      (desktop.sddm {
+        defaultSession = "plasma-bigscreen-wayland";
+        autoLoginUser = "nari";
+      })
 
       editors.nixvim
 
