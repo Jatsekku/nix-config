@@ -9,6 +9,8 @@
       ai.hermes.telegram
       ai.omniroute
 
+      desktop.plasma-bigscreen
+
       editors.nixvim
 
       services.avahi
