@@ -1,10 +1,12 @@
 { inputs, ... }:
 {
   den.aspects.system.flatpak = {
-    nixos = {
+    nixos = { pkgs, ... }: {
       imports = [ inputs.nix-flatpak.nixosModules.nix-flatpak ];
-
-      services.flatpak.enable = true;
+      xdg.portal = {
+        enable = true;
+        extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+      };
     };
 
     homeManaager = {
