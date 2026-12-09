@@ -9,8 +9,12 @@
       ai.hermes.telegram
       ai.omniroute
 
+      
       desktop.plasma-bigscreen
-      desktop.sddm
+      (desktop.sddm {
+        defaultSession = "plasma-bigscreen-wayland";
+        autoLoginUser = "nari";
+      })
 
       editors.nixvim
 
