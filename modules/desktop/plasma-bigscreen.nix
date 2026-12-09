@@ -4,8 +4,9 @@
     includes = [ den.aspects.desktop.plasma ];
 
     nixos = { pkgs, ... }: {
-      programs.kdeconnect.enable = true;
+      environment.systemPackages = [ pkgs.kdePackages.plasma-bigscreen ];
       services.displayManager.sessionPackages = [ pkgs.kdePackages.plasma-bigscreen ];
+      programs.kdeconnect.enable = true;
     };
 
     homeManager = { pkgs, ... }: {
