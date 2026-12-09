@@ -1,8 +1,11 @@
-{ den, ... }: {
+{ den, ... }:
+{
   den.aspects.desktop.plasma-bigscreen = {
     includes = [ den.aspects.desktop.plasma ];
-    nixos = {
+
+    nixos = { pkgs, ... }: {
       programs.kdeconnect.enable = true;
+      services.displayManager.sessionPackages = [ pkgs.kdePackages.plasma-bigscreen ];
     };
 
     homeManager = { pkgs, ... }: {
