@@ -15,6 +15,7 @@
       services.home-assistant
       services.immich
       services.jellyfin
+      services.wayvnc
       services.zigbee2mqtt
 
       shells.zsh
