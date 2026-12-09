@@ -1,12 +1,9 @@
-{
+{ den, ... }: {
   den.aspects.desktop.plasma-bigscreen = {
-    nixos =
-      { pkgs, ... }:
-      {
-        programs.kdeconnect.enable = true;
-        environment.systemPackages = with pkgs; [ kdePackages.plasma-bigscreen ];
-        services.displayManager.sessionPackages = [ pkgs.kdePackages.plasma-bigscreen ];
-      };
+    includes = [ den.aspects.desktop.plasma ];
+    nixos = {
+      programs.kdeconnect.enable = true;
+    };
 
     homeManager = { pkgs, ... }: {
       home.file.".config/plasma-bigscreen/kwinrc".text = ''
