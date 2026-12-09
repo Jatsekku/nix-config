@@ -474,6 +474,7 @@
         "fpu_exception": false,
         "cpuid_level": 22,
         "write_protect": false,
+        "tlb_size": 5252,
         "clflush_size": 64,
         "cache_alignment": 64,
         "address_sizes": {
@@ -670,7 +671,7 @@
         },
         "vendor": {
           "hex": "1d6b",
-          "name": "Linux 6.18.45 xhci-hcd",
+          "name": "Linux 6.18.66 xhci-hcd",
           "value": 7531
         },
         "device": {
@@ -684,7 +685,7 @@
           "value": 0
         },
         "serial": "0000:00:14.0",
-        "model": "Linux 6.18.45 xhci-hcd xHCI Host Controller",
+        "model": "Linux 6.18.66 xhci-hcd xHCI Host Controller",
         "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb1/1-0:1.0",
         "sysfs_bus_id": "1-0:1.0",
         "resources": [
@@ -757,7 +758,7 @@
         },
         "vendor": {
           "hex": "1d6b",
-          "name": "Linux 6.18.45 xhci-hcd",
+          "name": "Linux 6.18.66 xhci-hcd",
           "value": 7531
         },
         "device": {
@@ -771,7 +772,7 @@
           "value": 0
         },
         "serial": "0000:00:14.0",
-        "model": "Linux 6.18.45 xhci-hcd xHCI Host Controller",
+        "model": "Linux 6.18.66 xhci-hcd xHCI Host Controller",
         "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb2/2-0:1.0",
         "sysfs_bus_id": "2-0:1.0",
         "detail": {
@@ -945,7 +946,7 @@
         ]
       },
       {
-        "index": 34,
+        "index": 33,
         "attached_to": 21,
         "class_list": [
           "network_interface"
@@ -2140,7 +2141,7 @@
           287762808898,
           292057776195,
           408021893188,
-          141733920863
+          158913790047
         ]
       },
       {
