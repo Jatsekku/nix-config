@@ -1,16 +1,26 @@
 { lib, ... }:
 {
-  den.aspects.desktop.sddm = {
-    nixos = {
-      services.displayManager = {
-        # Do not hardcode specific DE/Compositor
-        defaultSession = lib.mkForce null;
+  den.aspects.desktop.sddm =
+    {
+      autoLoginUser ? null,
+      defaultSession ? null,
+    }:
+    {
+      nixos = {
+        services.displayManager = {
+          defaultSession = lib.mkForce defaultSession;
 
-        sddm = {
-          enable = true;
-          wayland.enable = true;
+          autoLogin = lib.mkIf (autoLoginUser != null) {
+            enable = true;
+            user = autoLoginUser;
+          };
+
+          sddm = {
+            enable = true;
+            wayland.enable = true;
+          };
         };
       };
     };
-  };
 }
+
