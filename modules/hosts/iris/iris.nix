@@ -46,6 +46,7 @@
       virtualization.docker
 
       web.chromium
+      web.youtube
     ];
   };
 }
