@@ -64,7 +64,7 @@
 
     # Higher-level VM managament based on NixVirt
     nix-vm = {
-      url = "path:/home/jatsekku/Projects/nixVM";
+      url = "github:Jatsekku/nixVM";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
