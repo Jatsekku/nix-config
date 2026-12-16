@@ -2,6 +2,7 @@
   den.aspects.system.grub = {
     nixos = {
       boot.loader = {
+        timeout = 1;
         # Allow modifing EFI boot variables
         efi.canTouchEfiVariables = true;
 
