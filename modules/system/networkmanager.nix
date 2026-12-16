@@ -1,4 +1,4 @@
-{
+{ lib, ... }: {
   den.aspects.system.networkmanager = {
     nixos = {
       networking.networkmanager = {
@@ -11,5 +11,9 @@
         wifi.backend = "wpa_supplicant";
       };
     };
+
+    # Reduce boot time
+    systemd.network.wait-online.enable = false;
+    systemd.services.NetworkManager-wait-online.enable = false;
   };
 }
