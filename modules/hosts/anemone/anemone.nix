@@ -9,6 +9,7 @@
       ai.ollama
       ai.opencode
 
+      cad.freecad
       cad.kicad
       cad.klayout
 
