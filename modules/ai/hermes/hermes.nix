@@ -1,6 +1,7 @@
 { den, inputs, ... }: {
   den.aspects.ai.hermes = {
     includes = with den.aspects; [
+      ai.hermes-kicad-mcp
       ai.omniroute
       virtualization.docker
     ];
