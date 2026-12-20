@@ -7,11 +7,18 @@ keys:
   - &user_jatsekku age1u69qefaa3sz2cm2lee5vldaxyfdqxgwv4p3cndxua5rmzu6zg5qqp6pcp7
 
 creation_rules:
+  - path_regex: modules/hosts/anemone/secrets.yaml
+    key_groups:
+      - age:
+          - *host_anemone
+          - *user_jatsekku
+
   - path_regex: modules/hosts/iris/secrets.yaml
     key_groups:
       - age:
           - *user_jatsekku
           - *host_iris
+
 
   - path_regex: modules/users/jatsekku/secrets.yaml
     key_groups:
