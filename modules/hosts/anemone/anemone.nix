@@ -11,6 +11,7 @@
 
       cad.freecad
       cad.kicad
+      cad.kicad-mcp
       cad.klayout
 
       desktop.plasma
