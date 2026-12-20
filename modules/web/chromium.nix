@@ -23,6 +23,8 @@
       programs.chromium = {
         enable = true;
         extensions = [
+          # Adblock
+          "gighmmpiobklfepjocnamgkkbiglidom"
           # Bitwarden Password Manager
           "nngceckbapebfimnlniiiahkandclblb"
           # Vimium
