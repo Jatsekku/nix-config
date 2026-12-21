@@ -1,10 +1,18 @@
 {
   den.aspects.cad.kicad-mcp = {
-    nixos =
+    nixos = {
+      sops.secrets."kicad-mcp/env" = {
+        key = "kicad-mcp/env";
+        mode = "0444";
+      };
+
+      networking.firewall.allowedTCPPorts = [ 3334 ];
+    };
+
+    homeManager =
       {
         pkgs,
-        lib,
-        config,
+        osConfig,
         ...
       }:
       let
@@ -114,21 +122,18 @@
         };
       in
       {
-        sops.secrets."kicad-mcp/env" = {
-          key = "kicad-mcp/env";
-          mode = "0444";
-        };
-
-        networking.firewall.allowedTCPPorts = [ port ];
-
-        systemd.services.kicad-mcp = {
-          description = "KiCad MCP Server over Streamable HTTP";
-          after = [ "network.target" ];
-          wantedBy = [ "multi-user.target" ];
-          serviceConfig = {
-            DynamicUser = true;
-            StateDirectory = "kicad-mcp";
-            EnvironmentFile = config.sops.secrets."kicad-mcp/env".path;
+        systemd.user.services.kicad-mcp = {
+          Unit = {
+            Description = "KiCad MCP Server over Streamable HTTP";
+            PartOf = [ "graphical-session.target" ];
+            After = [ "graphical-session.target" ];
+          };
+          Install = {
+            WantedBy = [ "graphical-session.target" ];
+          };
+          Service = {
+            Environment = "KICAD_MCP_KICAD_CLI=${pkgs.kicad}/bin/kicad-cli";
+            EnvironmentFile = osConfig.sops.secrets."kicad-mcp/env".path;
             ExecStart = "${kicad-mcp-pro}/bin/kicad-mcp-pro --transport streamable-http --host 0.0.0.0 --port ${toString port}";
             Restart = "on-failure";
             RestartSec = 5;
