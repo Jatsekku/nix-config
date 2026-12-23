@@ -22,6 +22,8 @@
 
       shells.zsh
 
+      security.dirbuster
+
       (system.disko ./_disko.nix)
       (system.facter ./_facter.json)
       system.facter-debug
